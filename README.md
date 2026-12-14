@@ -1,2 +1,5 @@
-# VoltKit_PWA
-VoltKit PWA is a replicate of Electrical Calculations App.
+Volt Kit - offline electrical calculators (PWA)
+Host these files together over HTTPS (GitHub Pages, Netlify, Cloudflare Pages...) or run locally:
+  python3 -m http.server 8000   then open http://localhost:8000
+Install: Chrome/Android -> menu > Install app. Safari/iOS -> Share > Add to Home Screen.
+After the first load it works with no connection.
